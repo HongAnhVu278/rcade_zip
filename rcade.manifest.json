@@ -1,0 +1,18 @@
+{
+  "$schema": "https://rcade.dev/manifest.schema.json",
+  "name": "zip",
+  "display_name": "zip",
+  "description": "puzzle game for connecting the number and filling the board",
+  "visibility": "public",
+  "authors": [
+    {
+      "display_name": "anh and sam!!"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
